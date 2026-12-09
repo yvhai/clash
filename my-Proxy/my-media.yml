@@ -1,8 +1,11 @@
 payload:
    # 内容：流媒体
   - DOMAIN-KEYWORD,5avarodriguez
-  - DOMAIN-KEYWORD,eporner
-  - DOMAIN-SUFFIX,surrit.com
+  - DOMAIN-SUFFIX,eporner.com
+  - DOMAIN-SUFFIX,surrit.com #missav
+  - DOMAIN-SUFFIX,avjoy.me
+  - DOMAIN-SUFFIX,ahcdn.com #xhamster
+  - DOMAIN-SUFFIX,xhcdn.com #xhamster
   - DOMAIN-SUFFIX,5isabellaclark.site
   - DOMAIN-SUFFIX,app-measurement.net
   - DOMAIN-SUFFIX,5avarodriguez.site
